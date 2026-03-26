@@ -1,49 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My App Store - Download Best Apps</title>
+    <title>Saki App Store | Premium Android Apps</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
-        /* CSS: ডিজাইন পার্ট */
-        body { font-family: 'Arial', sans-serif; background-color: #f4f7f6; margin: 0; padding: 0; }
-        header { background: #24292e; color: white; padding: 20px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-        .container { display: flex; flex-wrap: wrap; justify-content: center; padding: 20px; gap: 20px; }
+        :root { --primary: #00a884; --bg: #f8f9fa; --card: #ffffff; --text: #202124; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); }
         
-        /* App Card Design */
-        .app-card { background: white; border-radius: 15px; width: 280px; padding: 20px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
-        .app-card:hover { transform: translateY(-5px); }
-        .app-card img { width: 80px; height: 80px; border-radius: 18px; object-fit: cover; background: #eee; }
-        .app-card h2 { font-size: 1.4rem; margin: 15px 0 10px; color: #333; }
-        .app-card p { font-size: 0.9rem; color: #666; height: 40px; overflow: hidden; }
+        header { 
+            background: linear-gradient(135deg, #00a884 0%, #00796b 100%); 
+            color: white; padding: 50px 20px; text-align: center; 
+            border-bottom-left-radius: 40px; border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 25px rgba(0,168,132,0.2);
+        }
+        header h1 { font-size: 2.5rem; letter-spacing: -1px; }
+        header p { opacity: 0.9; font-weight: 300; }
+
+        .container { max-width: 1100px; margin: -30px auto 50px; padding: 0 20px; }
         
-        /* Download Button */
-        .download-btn { display: inline-block; background: #28a745; color: white; text-decoration: none; padding: 10px 25px; border-radius: 25px; font-weight: bold; margin-top: 15px; transition: background 0.3s; }
-        .download-btn:hover { background: #218838; }
+        .app-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); 
+            gap: 25px; 
+        }
+
+        .app-card { 
+            background: var(--card); border-radius: 24px; padding: 20px; 
+            text-align: center; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05); border: 1px solid #f0f0f0;
+        }
+        .app-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); border-color: var(--primary); }
+        
+        .app-card img { width: 90px; height: 90px; border-radius: 22%; object-fit: cover; margin-bottom: 15px; background: #fdfdfd; box-shadow: 0 5px 15px rgba(0,0,0,0.08); }
+        .app-card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 5px; color: #333; }
+        .app-card p { font-size: 0.8rem; color: #777; margin-bottom: 15px; height: 35px; overflow: hidden; }
+        
+        .btn-dl { 
+            background: var(--primary); color: white; text-decoration: none; 
+            padding: 10px 0; border-radius: 12px; display: block; 
+            font-size: 0.9rem; font-weight: 600; transition: 0.3s;
+        }
+        .btn-dl:hover { background: #008f6f; box-shadow: 0 5px 15px rgba(0,168,132,0.3); }
+
+        footer { text-align: center; padding: 40px; color: #aaa; font-size: 0.8rem; }
     </style>
 </head>
 <body>
 
 <header>
-    <h1>🚀 My App Store</h1>
-    <p>Premium Apps for Free</p>
+    <h1>Saki App Store</h1>
+    <p>সরাসরি এবং দ্রুত প্রিমিয়াম অ্যাপ ডাউনলোড করুন</p>
 </header>
 
 <div class="container">
-    <div class="app-card">
-        <img src="https://cdn-icons-png.flaticon.com/512/2092/2092202.png" alt="VPN">
-        <h2>Fast VPN</h2>
-        <p>Ultra fast and secure VPN service for your privacy.</p>
-        <a href="apps/vpn-app.apk" class="download-btn">Download APK</a>
-    </div>
-
-    <div class="app-card">
-        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail">
-        <h2>Mail Pro</h2>
-        <p>Manage all your emails in one place easily.</p>
-        <a href="#" class="download-btn">Download APK</a>
-    </div>
+    <div class="app-grid" id="appGrid">
+        </div>
 </div>
+
+<footer>&copy; 2026 Saki App Store | Designed for Fast Download</footer>
 
 </body>
 </html>
