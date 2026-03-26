@@ -3,22 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My App Store</title>
-    <link rel="stylesheet" href="style.css">
+    <title>My App Store - Download Best Apps</title>
+    <style>
+        /* CSS: ডিজাইন পার্ট */
+        body { font-family: 'Arial', sans-serif; background-color: #f4f7f6; margin: 0; padding: 0; }
+        header { background: #24292e; color: white; padding: 20px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .container { display: flex; flex-wrap: wrap; justify-content: center; padding: 20px; gap: 20px; }
+        
+        /* App Card Design */
+        .app-card { background: white; border-radius: 15px; width: 280px; padding: 20px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .app-card:hover { transform: translateY(-5px); }
+        .app-card img { width: 80px; height: 80px; border-radius: 18px; object-fit: cover; background: #eee; }
+        .app-card h2 { font-size: 1.4rem; margin: 15px 0 10px; color: #333; }
+        .app-card p { font-size: 0.9rem; color: #666; height: 40px; overflow: hidden; }
+        
+        /* Download Button */
+        .download-btn { display: inline-block; background: #28a745; color: white; text-decoration: none; padding: 10px 25px; border-radius: 25px; font-weight: bold; margin-top: 15px; transition: background 0.3s; }
+        .download-btn:hover { background: #218838; }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Welcome to My App Store</h1>
-    </header>
-    
-    <main class="app-container">
-        <div class="app-card">
-            <img src="app-icon.png" alt="App Icon">
-            <h2>Fast VPN</h2>
-            <p>High-speed secure VPN for android.</p>
-            <a href="apps/vpn-app.apk" class="download-btn">Download APK</a>
-        </div>
-        
-        </main>
+
+<header>
+    <h1>🚀 My App Store</h1>
+    <p>Premium Apps for Free</p>
+</header>
+
+<div class="container">
+    <div class="app-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2092/2092202.png" alt="VPN">
+        <h2>Fast VPN</h2>
+        <p>Ultra fast and secure VPN service for your privacy.</p>
+        <a href="apps/vpn-app.apk" class="download-btn">Download APK</a>
+    </div>
+
+    <div class="app-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail">
+        <h2>Mail Pro</h2>
+        <p>Manage all your emails in one place easily.</p>
+        <a href="#" class="download-btn">Download APK</a>
+    </div>
+</div>
+
 </body>
 </html>
